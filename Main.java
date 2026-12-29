@@ -13,4 +13,6 @@ public class Main {
 		System.out.println("Then age is "+s.age);
 		System.out.println("Then module is "+s.module);
 	}
+	
 }
+
